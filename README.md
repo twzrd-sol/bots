@@ -44,6 +44,7 @@ Table of Contents
 * [Hangouts Chat](https://developers.google.com/hangouts/chat/concepts/)
 
 ## Tools For Building Bots
+- [TWZRD Agent Intel](https://intel.twzrd.xyz) - Trust scoring for AI agents on Solana. Verify agent wallet identity before x402 micropayments. Free MCP: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
 * [wit.ai ](https://wit.ai/) - Easily create text or voice based bots that humans can chat with.
 * [Botkit](https://howdy.ai/botkit/) - Botkit eases the process of designing and running bots that live inside Slack.
 * [Dialogflow](https://dialogflow.com/) - Build natural and rich conversational experiences.
